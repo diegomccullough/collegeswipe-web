@@ -1,8 +1,19 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+
+// Each founder's `record` is shown only once they've given it. Never invent one.
+const founders: { name: string; photo: string; record?: string }[] = [
+  {
+    name: "Diego McCullough",
+    photo: "/images/team/diego.jpg",
+    record: "Won about $50k in private scholarships.",
+  },
+  { name: "Tristan Colombel", photo: "/images/team/tristan.jpg" },
+];
 
 export default function AboutPage() {
   return (
@@ -79,8 +90,55 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Founders */}
+      <section id="founders" aria-labelledby="founders-title" className="py-20 px-6" style={{ background: "#02040A" }}>
+        <div className="max-w-3xl mx-auto">
+          <motion.h2
+            id="founders-title"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-12"
+            style={{ fontSize: 28, fontWeight: 700, color: "#fff" }}
+          >
+            Meet the founders
+          </motion.h2>
+          <div className="grid sm:grid-cols-2 gap-6 max-w-sm sm:max-w-none mx-auto">
+            {founders.map((f, i) => (
+              <motion.figure
+                key={f.name}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: i * 0.1 }}
+                className="glass-card rounded-3xl p-5 m-0"
+              >
+                <Image
+                  src={f.photo}
+                  alt={f.name}
+                  width={800}
+                  height={1200}
+                  className="w-full rounded-2xl object-cover object-top"
+                  style={{ aspectRatio: "4 / 5", height: "auto" }}
+                />
+                <figcaption className="pt-5 px-1">
+                  <h3 style={{ fontSize: 18, fontWeight: 700, color: "#fff" }}>{f.name}</h3>
+                  <p className="mt-1" style={{ fontSize: 15, color: "rgba(255,255,255,0.65)" }}>Cofounder</p>
+                  {f.record && (
+                    <p className="mt-3" style={{ fontSize: 15, color: "rgba(255,255,255,0.65)", lineHeight: 1.65 }}>
+                      {f.record}
+                    </p>
+                  )}
+                </figcaption>
+              </motion.figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Values */}
-      <section className="py-20 px-6" style={{ background: "#02040A" }}>
+      <section className="py-20 px-6" style={{ background: "#0B1020" }}>
         <div className="max-w-6xl mx-auto">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
