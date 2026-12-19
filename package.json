@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app components/header.tsx components/footer.tsx components/app-swipe-video.tsx lib"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.12",
@@ -25,6 +27,8 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

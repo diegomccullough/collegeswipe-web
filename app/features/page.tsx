@@ -1,6 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
 
 const features = [
   {
@@ -36,12 +38,12 @@ const features = [
     badge: null,
   },
   {
-    icon: "💸",
-    title: "ScholarshipSwipe",
+    icon: "📚",
+    title: "Saved College Lists",
     description:
-      "Swipe through 10,000+ scholarships matched to your major, GPA, background, and location. Never miss a deadline again.",
+      "Save the colleges that stand out and return to a focused shortlist as you narrow down your search.",
     gradient: "linear-gradient(135deg, #A855F7, #7C3AED)",
-    badge: "PREMIUM",
+    badge: null,
   },
   {
     icon: "👫",
@@ -56,6 +58,7 @@ const features = [
 export default function FeaturesPage() {
   return (
     <div style={{ background: "#02040A", minHeight: "100vh" }}>
+      <Header />
       {/* Hero */}
       <section className="pt-32 pb-16 px-6 text-center">
         <motion.div
@@ -85,7 +88,7 @@ export default function FeaturesPage() {
             className="mx-auto"
             style={{ fontSize: 18, color: "rgba(255,255,255,0.6)", maxWidth: 480, lineHeight: 1.6 }}
           >
-            Six powerful tools designed to simplify every step of the college search.
+            Free tools designed to make college discovery clearer and easier to navigate.
           </p>
         </motion.div>
       </section>
@@ -115,13 +118,9 @@ export default function FeaturesPage() {
                     <span
                       className="px-3 py-1 rounded-full text-xs font-bold"
                       style={{
-                        background: f.badge === "PREMIUM"
-                          ? "linear-gradient(135deg, rgba(168,85,247,0.2), rgba(124,58,237,0.2))"
-                          : "rgba(255,255,255,0.08)",
-                        color: f.badge === "PREMIUM" ? "#A855F7" : "rgba(255,255,255,0.5)",
-                        border: f.badge === "PREMIUM"
-                          ? "1px solid rgba(168,85,247,0.3)"
-                          : "1px solid rgba(255,255,255,0.12)",
+                        background: "rgba(255,255,255,0.08)",
+                        color: "rgba(255,255,255,0.5)",
+                        border: "1px solid rgba(255,255,255,0.12)",
                         letterSpacing: "0.5px",
                       }}
                     >
@@ -173,8 +172,18 @@ export default function FeaturesPage() {
             </svg>
             Download on App Store
           </a>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.collegeswipe.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2.5 px-7 py-4 rounded-2xl font-bold transition-all duration-200 ml-3"
+            style={{ background: "transparent", color: "#fff", fontSize: 16, border: "1px solid rgba(255,255,255,.55)" }}
+          >
+            Get it on Google Play
+          </a>
         </motion.div>
       </section>
+      <Footer />
     </div>
   );
 }

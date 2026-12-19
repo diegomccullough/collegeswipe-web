@@ -4,8 +4,8 @@ import { Footer } from "@/components/footer"
 import { CONTACT_FORM_EMBED_URL } from "@/lib/constants"
 
 export const metadata: Metadata = {
-  title: "Contact Us — CollegeSwipe",
-  description: "Get in touch with the CollegeSwipe team. We'd love to hear from you.",
+  title: "Request a CollegeSwipe Scholars Demo",
+  description: "Talk with the CollegeSwipe team about bringing personalized scholarship discovery to your organization.",
 }
 
 export default function ContactPage() {
@@ -29,7 +29,7 @@ export default function ContactPage() {
               marginBottom: 16,
             }}
           >
-            Get in touch
+            CollegeSwipe Scholars
           </p>
           <h1
             style={{
@@ -41,10 +41,10 @@ export default function ContactPage() {
               marginBottom: 16,
             }}
           >
-            Contact Us
+            Request a Demo
           </h1>
           <p style={{ fontSize: 15, color: "rgba(255,255,255,0.35)", maxWidth: 480, margin: "0 auto" }}>
-            Have a question, feedback, or partnership idea? Send us a message below.
+            Tell us about your students and program. We&apos;ll follow up to learn what scholarship support would be most useful for your organization.
           </p>
         </div>
       </section>
@@ -65,7 +65,7 @@ export default function ContactPage() {
               frameBorder="0"
               marginHeight={0}
               marginWidth={0}
-              title="Contact CollegeSwipe"
+              title="Request a CollegeSwipe Scholars demo"
             >
               Loading…
             </iframe>

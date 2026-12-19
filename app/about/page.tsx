@@ -1,10 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
 
 export default function AboutPage() {
   return (
     <div style={{ background: "#02040A", minHeight: "100vh" }}>
+      <Header />
       {/* Hero */}
       <section className="pt-32 pb-20 px-6 text-center relative overflow-hidden">
         <div
@@ -41,8 +44,7 @@ export default function AboutPage() {
             className="mx-auto"
             style={{ fontSize: 18, color: "rgba(255,255,255,0.6)", maxWidth: 560, lineHeight: 1.7 }}
           >
-            CollegeSwipe was born from a simple frustration: the college search process is broken,
-            overwhelming, and favors students who can afford expensive counselors.
+            We build technology that helps students find the right college path and the resources to afford it.
           </p>
         </motion.div>
       </section>
@@ -69,8 +71,8 @@ export default function AboutPage() {
                 where they stand, and confidence in where they&apos;re applying.
               </p>
               <p>
-                CollegeSwipe brings the best parts of modern consumer apps (fast, visual, addictive in a
-                good way) to a process that has been stuck in 1995.
+                CollegeSwipe combines a free college discovery app for students with Scholars, an organizational
+                platform designed to connect students with relevant, verified scholarship opportunities.
               </p>
             </div>
           </motion.div>
@@ -107,7 +109,7 @@ export default function AboutPage() {
               {
                 icon: "🤝",
                 title: "Access",
-                description: "Free forever for core features. Great tools shouldn't be gatekept.",
+                description: "College discovery stays free. Great tools shouldn't be gatekept.",
                 gradient: "linear-gradient(135deg, #22C55E, #3B82F6)",
               },
             ].map((v, i) => (
@@ -156,7 +158,7 @@ export default function AboutPage() {
             Join us.
           </h2>
           <p className="mb-8" style={{ fontSize: 17, color: "rgba(255,255,255,0.8)" }}>
-            Download CollegeSwipe free on iOS today.
+            Explore the free student app or talk with us about CollegeSwipe Scholars.
           </p>
           <a
             href="https://apps.apple.com/app/id6756989742"
@@ -170,8 +172,18 @@ export default function AboutPage() {
             </svg>
             Download on App Store
           </a>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.collegeswipe.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2.5 px-7 py-4 rounded-2xl font-bold transition-all duration-200 ml-3"
+            style={{ background: "transparent", color: "#fff", fontSize: 16, border: "1px solid rgba(255,255,255,.55)" }}
+          >
+            Get it on Google Play
+          </a>
         </motion.div>
       </section>
+      <Footer />
     </div>
   );
 }

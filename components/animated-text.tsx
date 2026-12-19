@@ -14,10 +14,9 @@ export function AnimatedText({ text, delay = 0 }: AnimatedTextProps) {
   return (
     <motion.span
       className="font-bold tracking-tighter font-serif"
-      style={{ color: "#FFFFFF", fontWeight: 900, display: "inline" }}
       initial="hidden"
       animate="visible"
-      style={{ perspective: 400, display: "inline-block" }}
+      style={{ color: "#FFFFFF", fontWeight: 900, perspective: 400, display: "inline-block" }}
     >
       {words.map((word, wordIndex) => (
         <span key={wordIndex} style={{ display: "inline-block", whiteSpace: "nowrap" }}>
