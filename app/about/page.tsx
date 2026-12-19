@@ -9,10 +9,10 @@ import { Footer } from "@/components/footer";
 const founders: { name: string; photo: string; record?: string }[] = [
   {
     name: "Diego McCullough",
-    photo: "/images/team/diego.jpg",
+    photo: "/images/team/diego-portrait.jpg",
     record: "Won about $50k in private scholarships.",
   },
-  { name: "Tristan Colombel", photo: "/images/team/tristan.jpg" },
+  { name: "Tristan Colombel", photo: "/images/team/tristan-portrait.jpg" },
 ];
 
 export default function AboutPage() {
@@ -118,8 +118,8 @@ export default function AboutPage() {
                   src={f.photo}
                   alt={f.name}
                   width={800}
-                  height={1200}
-                  className="w-full rounded-2xl object-cover object-top"
+                  height={1000}
+                  className="w-full rounded-2xl"
                   style={{ aspectRatio: "4 / 5", height: "auto" }}
                 />
                 <figcaption className="pt-5 px-1">
