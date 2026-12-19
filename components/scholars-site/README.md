@@ -5,16 +5,9 @@ Two pages for organizations (programs, schools, nonprofits), built 2026-12-19:
 - `/scholars` (`app/scholars/page.tsx`): what CollegeSwipe Scholars does for students and for a program's staff. Every button leads to `/demo`.
 - `/demo` (`app/demo/page.tsx`): the 90-second film, the demo request form, and a 7-step tour of real app screens.
 
-## Why they're self-contained
+## How they fit the site
 
-This repo's `master` is the September 2026 site. The live collegeswipe.app was rebuilt after that, and its code isn't in this repo. So these pages carry their own header, footer, fonts and styles, all prefixed `ss-`, in the live site's colors. They look the same dropped into either version.
-
-## Moving them into the live site's code
-
-1. Copy `app/scholars/`, `app/demo/`, `components/scholars-site/`, `public/images/scholars/tour/`, `public/images/team/diego.jpg` and `public/images/scholars/bucks-hello.webp`. The film and the two other Scholars images are already on the live site, at the same paths.
-2. In the live header and footer, point "Scholars" at `/scholars` (not `/#scholars`), and "Request a Demo" and "See Scholars with your program" at `/demo`.
-3. Optional: swap `SiteChrome`'s header and footer for the live site's own.
-4. Set `metadataBase: new URL("https://www.collegeswipe.app")` in the root layout, so link previews get the full image address.
+They use the site's own header, footer and fonts. Their content is styled by `scholars-site.css`, where every class starts with `ss-`, so it never clashes with `app/globals.css`. The header, footer and home page send "Scholars" to `/scholars` and "Request a Demo" to `/demo`. `/contact` stays as the general contact page.
 
 ## Demo requests
 

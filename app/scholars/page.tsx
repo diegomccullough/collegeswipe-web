@@ -24,7 +24,7 @@ export const metadata: Metadata = {
  */
 export default function ScholarsPage() {
   return (
-    <SiteChrome current="scholars">
+    <SiteChrome>
       <section className="ss-hero ss-dark" aria-labelledby="ss-hero-title">
         <div>
           <p className="ss-label">CollegeSwipe Scholars · for programs and schools</p>

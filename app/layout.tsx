@@ -8,6 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.collegeswipe.app"),
   title: "CollegeSwipe — College discovery and scholarship access",
   description: "CollegeSwipe helps organizations connect students with verified scholarship opportunities while making college discovery accessible to everyone.",
 }

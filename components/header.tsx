@@ -6,7 +6,7 @@ import Link from "next/link"
 import { Menu, X } from "lucide-react"
 
 const navItems = [
-  { label: "Scholars", href: "/#scholars" },
+  { label: "Scholars", href: "/scholars" },
   { label: "Student App", href: "/#student-app" },
   { label: "About", href: "/about" },
 ]
@@ -24,7 +24,7 @@ export function Header() {
         <nav className="desktop-nav" aria-label="Primary navigation">
           {navItems.map((item) => <Link key={item.label} href={item.href}>{item.label}</Link>)}
         </nav>
-        <Link href="/contact" className="button button--small button--primary desktop-demo">Request a Demo</Link>
+        <Link href="/demo" className="button button--small button--primary desktop-demo">Request a Demo</Link>
         <button type="button" className="menu-button" onClick={() => setIsOpen((value) => !value)} aria-expanded={isOpen} aria-controls="mobile-navigation" aria-label={isOpen ? "Close navigation" : "Open navigation"}>
           {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
@@ -32,7 +32,7 @@ export function Header() {
       {isOpen && (
         <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
           {navItems.map((item) => <Link key={item.label} href={item.href} onClick={() => setIsOpen(false)}>{item.label}</Link>)}
-          <Link href="/contact" className="button button--primary" onClick={() => setIsOpen(false)}>Request a Demo</Link>
+          <Link href="/demo" className="button button--primary" onClick={() => setIsOpen(false)}>Request a Demo</Link>
         </nav>
       )}
     </header>

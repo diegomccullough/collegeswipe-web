@@ -23,7 +23,7 @@ export const metadata: Metadata = {
  */
 export default function DemoPage() {
   return (
-    <SiteChrome current="demo">
+    <SiteChrome>
       <section className="ss-hero ss-hero--short ss-dark" aria-labelledby="ss-demo-title">
         <div className="ss-demo">
           <div>

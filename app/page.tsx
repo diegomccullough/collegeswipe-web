@@ -45,8 +45,8 @@ export default function Home() {
           <h2>Helping students find their future and fund it.</h2>
           <p className="hero__lede">Connect students with personalized, verified scholarship opportunities while giving your team a clearer way to support their progress.</p>
           <div className="button-row">
-            <Link href="/contact" className="button button--primary">Request a Demo <ChevronRight aria-hidden="true" /></Link>
-            <Link href="#scholars" className="button button--secondary">Explore Scholars <ArrowUpRight aria-hidden="true" /></Link>
+            <Link href="/demo" className="button button--primary">Request a Demo <ChevronRight aria-hidden="true" /></Link>
+            <Link href="/scholars" className="button button--secondary">Explore Scholars <ArrowUpRight aria-hidden="true" /></Link>
           </div>
         </div>
 
@@ -72,7 +72,7 @@ export default function Home() {
       <section id="scholars" className="section scholars-section">
         <div className="section-heading section-heading--split">
           <div><p className="section-label">CollegeSwipe Scholars</p><h2>Scholarship support that starts with the student.</h2></div>
-          <div><p>Our paid organizational platform helps teams connect students with personalized, verified opportunities—without sending them into another endless scholarship database.</p><Link href="/contact" className="text-link">See Scholars with your program <ArrowUpRight aria-hidden="true" /></Link></div>
+          <div><p>Our paid organizational platform helps teams connect students with personalized, verified opportunities—without sending them into another endless scholarship database.</p><Link href="/demo" className="text-link">See Scholars with your program <ArrowUpRight aria-hidden="true" /></Link></div>
         </div>
 
         <div className="capability-grid">
@@ -98,7 +98,7 @@ export default function Home() {
         <div className="mission-section__products"><div><span>For organizations</span><h3>CollegeSwipe Scholars</h3><p>Paid organizational licensing is our primary commercial model.</p></div><div><span>For students</span><h3>CollegeSwipe mobile app</h3><p>College discovery remains free for individual students.</p></div></div>
       </section>
 
-      <section className="final-cta"><div><p className="section-label">Bring better scholarship access to your students</p><h2>Let’s talk about your program.</h2></div><Link href="/contact" className="button button--light">Request a Demo <ArrowUpRight aria-hidden="true" /></Link></section>
+      <section className="final-cta"><div><p className="section-label">Bring better scholarship access to your students</p><h2>Let’s talk about your program.</h2></div><Link href="/demo" className="button button--light">Request a Demo <ArrowUpRight aria-hidden="true" /></Link></section>
       <Footer />
     </main>
   )
