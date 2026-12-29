@@ -13,7 +13,7 @@ They use the site's own header, footer and fonts. Their content is styled by `sc
 
 The form opens the visitor's email app with the request filled in, addressed to `DEMO_REQUEST_EMAIL` in `site.ts`. That's a founder's inbox until the company address exists. Change it there, in one place. Once there's a sender such as Resend, replace `send()` in `demo-request-form.tsx` with a POST to an API route.
 
-Events sent to Vercel Analytics: `demo_request` (organization type and size, no names or emails) and `tour_step`. Custom events need a Vercel Pro plan; without one they're dropped and nothing breaks.
+No analytics events are sent. Vercel Analytics was removed for the move to Cloudflare.
 
 ## Rules for the words
 

@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import { track } from "@vercel/analytics"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 
 type Step = { tag: string; title: string; text: string; image: string; alt: string }
@@ -69,7 +68,6 @@ export function ProductTour() {
 
   function go(next: number) {
     setAt(next)
-    track("tour_step", { step: next + 1 })
   }
 
   return (

@@ -1,7 +1,6 @@
 "use client"
 
 import { useState, type FormEvent } from "react"
-import { track } from "@vercel/analytics"
 import { ArrowRight } from "lucide-react"
 import { DEMO_REQUEST_EMAIL } from "./site"
 
@@ -51,7 +50,6 @@ export function DemoRequestForm() {
       value("notes") || "-",
     ].join("\n")
     const subject = `Scholars demo request: ${org}`
-    track("demo_request", { type: value("type") || "unknown", size: value("size") || "unknown" })
     window.location.href = `mailto:${DEMO_REQUEST_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
     setOpened(true)
   }
