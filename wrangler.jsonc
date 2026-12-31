@@ -2,7 +2,11 @@
   // Serves the plain files that `npm run build` writes to out/.
   "name": "collegeswipe-web",
   "compatibility_date": "2026-12-01",
+  "main": "worker.js",
   "assets": {
+    "binding": "ASSETS",
+    // Only the root runs worker.js; other pages are served directly, free.
+    "run_worker_first": ["/"],
     "directory": "./out",
     "not_found_handling": "404-page"
   }
